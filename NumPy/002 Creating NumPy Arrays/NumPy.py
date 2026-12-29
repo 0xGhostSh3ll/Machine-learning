@@ -1,0 +1,10 @@
+import numpy as np
+numbers=np.zeros(5)
+print(numbers)
+number=np.zeros(5,dtype=int)
+print(number)
+one=np.ones(5)
+print(one)
+num=np.ones(5, dtype=int)
+print(num)
+Number=np.arange(1,10,2) #np.arange(start, stop, step)
