@@ -1,0 +1,35 @@
+import numpy as np
+number=np.array(10)
+print("Dimension:",number.ndim)
+print(number)
+numbers=np.array([10,20,30,40,50])
+print(numbers)
+print("Dimension:",numbers.ndim)
+print("Shape:",numbers.shape)
+arr=np.array([
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9 ]
+])
+print(arr)
+print("Dimension:",arr.ndim)
+print("Shape:",arr.shape)
+arry=np.array(       #(2, 2, 2)
+                      #│  │  │
+                      #│  │  └── Багана (columns)
+                      #│  └───── Мөр (rows)
+                      #└──────── 2-D array-ийн тоо
+    [
+    [
+        [1, 2],
+        [3, 4]
+    ],
+    [
+        [5, 6],
+        [7, 8]
+    ]
+]
+)
+print(arry)
+print("Dimension:",arry.ndim)
+print("Shape:",arry.shape)
