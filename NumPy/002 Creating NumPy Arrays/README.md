@@ -173,13 +173,3 @@ print(numbers)
 [10, 20, 30, 40, 50]
 ```
 
-## 9. Сурсан зүйлс
-
-- `np.array()`
-- `np.zeros()`
-- `np.ones()`
-- `np.arange()`
-- `np.linspace()`
-- `dtype`
-- NumPy Array үүсгэх үндсэн аргууд
-
